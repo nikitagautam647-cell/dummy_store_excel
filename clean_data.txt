@@ -1,0 +1,13 @@
+Data Cleaning & Transformation (The Process):-
+
+To make the data "analysis-ready," the following steps were performed:
+
+1) Standardization: Ensured all Date columns (Order Date, Ship Date) were in a uniform date format.
+
+2) Data Validation: Checked for duplicate Order IDs to ensure data integrity.
+
+3) Currency Formatting: Applied accounting formats to financial columns ($) for better readability.
+
+4) Trim & Clean: Used the TRIM() function (as seen in Column Q) to remove any leading or trailing spaces from text fields like 'Rep Name'.
+
+5) Calculated Fields: Verified that Total Profit = Total Revenue - Total Cost to ensure no calculation errors existed in the raw source.

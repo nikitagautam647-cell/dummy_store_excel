@@ -1,0 +1,11 @@
+Results & Key Insights (The Outcome):-
+
+After cleaning, the data was summarized to provide actionable business insights:
+
+1) Top Performing Regions: Identified which geographic regions generated the highest revenue and profit.
+
+2) Product Performance: Analyzed which 'Item Types' (e.g., Office Supplies, Cosmetics) have the highest profit margins.
+
+3) Sales Channel Efficiency: Compared the volume and profitability of 'Online' vs. 'Offline' sales.
+
+4) Sales Rep Analysis: Tracked the performance of individual sales representatives based on total units sold.

@@ -1,0 +1,9 @@
+Raw Data (The Starting Point)
+Raw data-
+
+The initial dataset was a raw dump of global sales transactions. It contained 14+ columns with various data types:
+
+1)Geographical Data: Region and Country.
+2) Order Details: Item Type, Sales Channel (Online/Offline), Order Priority, and Date fields.
+3) Financial Metrics: Units Sold, Unit Price, Unit Cost, Total Revenue, Total Cost, and Total Profit.
+4) Identifying Info: Order ID and Rep Name.
